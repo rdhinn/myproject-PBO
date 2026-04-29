@@ -1,0 +1,23 @@
+<?php
+
+namespace App\Controllers;
+
+use App\Controllers\BaseController;
+use CodeIgniter\HTTP\ResponseInterface;
+
+class ProdukController extends BaseController
+{
+    public function index(): string
+    {
+        $data = [
+            'title' => 'Produk',
+            'content' => view('v_produk'),
+        ];
+        return view('v_produk', $data);
+    }
+    
+    function product()
+    {
+        return view('v_produk');
+    }
+}
